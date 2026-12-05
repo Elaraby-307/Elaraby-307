@@ -43,11 +43,19 @@ Linux · Web Security · Enumeration · Vulnerability Assessment · Exploitation
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
 - [CyberTalents](https://cybertalents.com/)
 
-### 📫 Connect With Me
+<h3 align="left">Connect With Me</h3>
 
-- [LinkedIn](https://www.linkedin.com/in/mohamed-elaraby-b940112a7/)
-- [Discord](https://discord.com/channels/@me)
-
+<p align="left">
+  <a href="https://www.linkedin.com/in/mohamed-elaraby-b940112a7/" target="_blank">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" height="38" alt="LinkedIn"/>
+  </a>
+  <a href="https://discord.com/users/1217878599475134599" target="_blank">
+    <img src="https://cdn.simpleicons.org/discord/5865F2" width="38" height="38" alt="Discord"/>
+  </a>
+  <a href="https://github.com/Elaraby-307" target="_blank">
+    <img src="https://cdn.simpleicons.org/github/181717" width="38" height="38" alt="GitHub"/>
+  </a>
+</p>
 ---
 
 *Always learning. Always exploring. Always improving.*
